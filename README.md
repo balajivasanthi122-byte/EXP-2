@@ -32,6 +32,9 @@ To create a 3D solid model of a Guide Slider using 3DEXPERIENCE CATIA with a rec
 10. Inspect the completed 3D model using isometric and orthographic views and save the part file.
 
 # OUTPUT
+
+<img width="1366" height="1440" alt="image" src="https://github.com/user-attachments/assets/73c6d1d5-10b6-41a0-909f-b155bd52e948" />
+<img width="1420" height="1596" alt="image" src="https://github.com/user-attachments/assets/0ce0d36e-52ba-4b03-b901-14553d0f6310" />
 <img width="1600" height="877" alt="image" src="https://github.com/user-attachments/assets/ea93472c-2e89-41b5-ab12-2e752bcb6847" />
 
 # RESULT
